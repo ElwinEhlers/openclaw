@@ -1,0 +1,42 @@
+{
+  "gateway": {
+    "storageDir": "/home/sbin/.openclaw/storage",
+    "workspaceDir": "/home/sbin/.openclaw/workspace",
+    "logLevel": "info",
+    "port": 0
+  },
+  "providers": {
+    "api": {
+      "enabled": true,
+      "token": "${OPENCLAW_API_KEY}"
+    }
+  },
+  "models": {
+    "default": "nvidia/moonshotai/kimi-k2.5",
+    "aliases": {
+      "kimi": "nvidia/moonshotai/kimi-k2.5"
+    },
+    "providers": {
+      "nvidia": {
+        "type": "openai-compatible",
+        "baseUrl": "https://integrate.api.nvidia.com/v1",
+        "apiKey": "${NVIDIA_API_KEY}"
+      }
+    }
+  },
+  "tools": {
+    "exec": {
+      "enabled": true,
+      "security": "allowlist",
+      "approvals": "/home/sbin/.openclaw/workspace/exec-approvals.json"
+    }
+  },
+  "channels": {
+    "webchat": {
+      "enabled": true
+    }
+  },
+  "skills": {
+    "dirs": ["~/.npm-global/lib/node_modules/openclaw/skills"]
+  }
+}

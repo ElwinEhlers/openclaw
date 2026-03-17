@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "tool": "exec",
+      "command": "openclaw",
+      "action": "allow"
+    },
+    {
+      "tool": "exec",
+      "command": "systemctl",
+      "action": "ask"
+    },
+    {
+      "tool": "exec",
+      "command": "journalctl",
+      "action": "allow"
+    },
+    {
+      "tool": "exec",
+      "command": "git",
+      "action": "allow"
+    },
+    {
+      "tool": "exec",
+      "command": "npm",
+      "action": "ask"
+    },
+    {
+      "tool": "read",
+      "action": "allow"
+    },
+    {
+      "tool": "write",
+      "action": "ask"
+    },
+    {
+      "tool": "edit",
+      "action": "ask"
+    },
+    {
+      "tool": "web_search",
+      "action": "allow"
+    },
+    {
+      "tool": "web_fetch",
+      "action": "allow"
+    }
+  ]
+}

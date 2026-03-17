@@ -1,0 +1,270 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "command": "systemctl *",
+      "allow": true,
+      "elevated": true
+    },
+    {
+      "command": "service *",
+      "allow": true,
+      "elevated": true
+    },
+    {
+      "command": "apt *",
+      "allow": true,
+      "elevated": true
+    },
+    {
+      "command": "dpkg *",
+      "allow": true,
+      "elevated": true
+    },
+    {
+      "command": "loginctl *",
+      "allow": true,
+      "elevated": true
+    },
+    {
+      "command": "journalctl *",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "pve*",
+      "allow": true,
+      "elevated": true
+    },
+    {
+      "command": "qm *",
+      "allow": true,
+      "elevated": true
+    },
+    {
+      "command": "pct *",
+      "allow": true,
+      "elevated": true
+    },
+    {
+      "command": "ip *",
+      "allow": true,
+      "elevated": true
+    },
+    {
+      "command": "iptables *",
+      "allow": true,
+      "elevated": true
+    },
+    {
+      "command": "nft *",
+      "allow": true,
+      "elevated": true
+    },
+    {
+      "command": "docker *",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "docker-compose *",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "kubectl *",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "ping *",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "traceroute *",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "curl *",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "wget *",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "git *",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "ssh *",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "scp *",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "cat *",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "tail *",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "head *",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "grep *",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "awk *",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "sed *",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "find *",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "ls *",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "df *",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "du *",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "free *",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "top *",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "htop *",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "ps *",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "netstat *",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "ss *",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "lsof *",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "uptime",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "whoami",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "id",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "uname *",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "hostname",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "date",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "pwd",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "mkdir *",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "touch *",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "mv *",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "cp *",
+      "allow": true,
+      "elevated": false
+    },
+    {
+      "command": "rm *",
+      "allow": false,
+      "elevated": false
+    },
+    {
+      "command": "sudo *",
+      "allow": true,
+      "elevated": true
+    },
+    {
+      "command": "*",
+      "allow": false,
+      "elevated": false
+    }
+  ]
+}
